@@ -18,7 +18,7 @@
 
 Sou desenvolvedor full stack, formado em Sistemas de Informação. Transformo telas prontas do Figma em sistemas completos: a página que o público usa, o servidor, o banco de dados e o painel em que o cliente administra tudo.
 
-Trabalho em projetos de clientes reais, da primeira tela à publicação, e só coloco no ar o que testei e revisei. Também escrevi quatro guias sobre desenvolvimento web, segurança, inteligência artificial e produtividade.
+Trabalho em projetos de clientes reais, da primeira tela à publicação, e só coloco no ar o que testei e revisei.
 
 ### Um exemplo do que posso construir
 
