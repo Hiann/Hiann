@@ -32,7 +32,7 @@ No meu TCC, treinei um modelo de visão computacional para encontrar [plaquetas 
 | **Back-end** | Trabalho com APIs em Node.js que recebem os dados da tela, validam, gravam no banco e devolvem a resposta |
 | **Banco de dados** | Crio e configuro bancos MySQL, com as tabelas que guardam conteúdo, usuários e contatos |
 | **Painel administrativo** | Monto a área em que o cliente entra com login, edita o site, vê os contatos recebidos e acompanha os números |
-| **Publicação** | Coloco no ar e atualizo aplicações Node.js no servidor, uso cPanel e Vercel e automatizo testes com GitHub Actions |
+| **Publicação** | Coloco no ar e atualizo aplicações Node.js no servidor, em cPanel e Vercel |
 | **Cibersegurança** | Tenho conhecimentos básicos e aplico nos projetos: proteção de senhas, controle de acesso, validação de dados e backup |
 
 Também uso agentes de IA para programar, sempre revisando e testando o código antes de publicar.
@@ -44,7 +44,7 @@ Também uso agentes de IA para programar, sempre revisando e testando o código 
 | **Linguagens** | JavaScript, TypeScript, SQL, HTML e CSS |
 | **Front-end** | React, Next.js e Vite |
 | **Back-end e banco** | Node.js e MySQL |
-| **Publicação** | cPanel, Vercel e GitHub Actions |
+| **Publicação** | cPanel e Vercel |
 | **Ferramentas** | Git, GitHub, VS Code, Claude Code e Figma (para consultar os protótipos) |
 
 ## Projetos em destaque
