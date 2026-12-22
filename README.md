@@ -16,15 +16,15 @@
 
 ## Sobre mim
 
-Sou desenvolvedor full stack, formado em Sistemas de Informação. Construo projetos web completos: a interface que a pessoa usa, o servidor, o banco de dados e o painel em que o cliente administra tudo.
+Sou desenvolvedor full stack, formado em Sistemas de Informação. Recebo as telas já prototipadas no Figma e, a partir delas, programo o projeto completo: a interface que a pessoa usa, o servidor, o banco de dados e o painel em que o cliente administra tudo. A criação do design não é comigo: meu trabalho começa na codificação.
 
-Um exemplo é uma página de links que construí para uma empresa, com painel administrativo, editor visual e métricas de acesso, feita com **React**, **Node.js** e **MySQL**.
+Um exemplo é uma página de links que programei para uma empresa, com painel administrativo, editor visual e métricas de acesso, feita com **React**, **Node.js** e **MySQL**.
 
 ## O que eu faço
 
 | Área | Na prática |
 |---|---|
-| **Front-end** | Transformo o layout do Figma em páginas que funcionam no computador e no celular |
+| **Front-end** | Codifico as telas prontas do Figma em páginas que funcionam no computador e no celular |
 | **Back-end** | Crio APIs em Node.js, com login, regras do sistema e integração com o banco |
 | **Banco de dados** | Modelo tabelas, relacionamentos e consultas em MySQL |
 | **Painel administrativo** | Monto a área em que o cliente entra com senha, edita o conteúdo e acompanha os números |
@@ -41,7 +41,7 @@ Também uso agentes de IA para programar, sempre revisando e testando o código 
 | **Front-end** | React, Next.js e Vite |
 | **Back-end e banco** | Node.js e MySQL |
 | **Publicação** | cPanel, Vercel e GitHub Actions |
-| **Ferramentas** | Git, GitHub, VS Code, Figma e Claude Code |
+| **Ferramentas** | Git, GitHub, VS Code, Claude Code e Figma (para consultar os protótipos) |
 
 ## Projetos em destaque
 
