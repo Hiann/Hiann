@@ -20,7 +20,7 @@ Sou desenvolvedor full stack, formado em Sistemas de Informação. Recebo as tel
 
 Trabalho em projetos de clientes reais e participo de todas as etapas, da primeira tela ao sistema no ar. Testo e reviso antes de publicar. O que aprendo no caminho eu organizo e compartilho: já escrevi quatro guias sobre desenvolvimento web, segurança, inteligência artificial e produtividade.
 
-Um exemplo do que já fiz é uma página de links que programei para uma empresa, com painel administrativo, editor visual e métricas de acesso, feita com **React**, **Node.js** e **MySQL**.
+Um exemplo do que posso desenvolver: um sistema de agendamento para uma clínica. O paciente escolhe o dia e o horário pelo celular, o servidor confere se a vaga está livre e grava no banco, e a recepção acompanha tudo em um painel com login, agenda do dia e relatórios. Tudo isso com **React**, **Node.js** e **MySQL**.
 
 ## O que eu faço
 
