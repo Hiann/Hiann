@@ -15,7 +15,9 @@
 
 ## Sobre mim
 
-Sou desenvolvedor full stack, formado em Sistemas de Informação pelo IF Goiano. No trabalho, recebo as telas prontas no Figma e construo o que vem depois: as páginas, o painel em que o cliente edita o próprio conteúdo e o banco de dados. São projetos de clientes reais, que acompanho até a publicação.
+Sou desenvolvedor full stack, formado em Sistemas de Informação pelo IF Goiano. Recebo as telas prontas no Figma e programo o projeto inteiro: front-end, back-end, banco de dados e painel administrativo.
+
+Na prática, funciona assim: o visitante preenche o formulário do site, a API confere os dados e grava no MySQL, e o contato aparece no painel do cliente. Pelo mesmo painel, ele entra com login, troca um título ou um texto e a mudança vai para o site, sem ninguém mexer no código. São projetos de clientes reais, que acompanho até a publicação.
 
 Nos projetos próprios, parto de problemas fáceis de reconhecer. A clínica que marca dois pacientes no mesmo horário. A loja que só descobre que o produto acabou na hora de vender. O estudante que precisa treinar para a banca do TCC. Cada um virou um sistema, e o código está aqui no meu GitHub.
 
@@ -26,8 +28,9 @@ No meu TCC, treinei um modelo de visão computacional para encontrar [plaquetas 
 | Área | Na prática |
 |---|---|
 | **Front-end** | Codifico as telas prontas do Figma em páginas que funcionam no computador e no celular |
-| **Banco de dados** | Crio e configuro bancos de dados MySQL |
-| **Painel administrativo** | Monto a área em que o cliente entra com senha, edita o conteúdo e acompanha os números |
+| **Back-end** | Trabalho com APIs que recebem os dados da tela, validam, gravam no banco e devolvem a resposta |
+| **Banco de dados** | Crio e configuro bancos MySQL, com as tabelas que guardam conteúdo, usuários e contatos |
+| **Painel administrativo** | Monto a área em que o cliente entra com login, edita o site, vê os contatos recebidos e acompanha os números |
 | **Publicação** | Coloco o projeto no ar em cPanel e Vercel e automatizo testes com GitHub Actions |
 | **Cibersegurança** | Tenho conhecimentos básicos e aplico nos projetos: proteção de senhas, controle de acesso, validação de dados e backup |
 
