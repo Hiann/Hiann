@@ -16,11 +16,17 @@
 
 ## Sobre mim
 
-Sou desenvolvedor full stack, formado em Sistemas de Informação. Recebo as telas já prototipadas no Figma e, a partir delas, programo o projeto completo: a interface que a pessoa usa, o servidor, o banco de dados e o painel em que o cliente administra tudo. A criação do design não é comigo: meu trabalho começa na codificação.
+Sou desenvolvedor full stack, formado em Sistemas de Informação. Transformo telas prontas do Figma em sistemas completos: a página que o público usa, o servidor, o banco de dados e o painel em que o cliente administra tudo.
 
-Trabalho em projetos de clientes reais e participo de todas as etapas, da primeira tela ao sistema no ar. Testo e reviso antes de publicar. O que aprendo no caminho eu organizo e compartilho: já escrevi quatro guias sobre desenvolvimento web, segurança, inteligência artificial e produtividade.
+Trabalho em projetos de clientes reais, da primeira tela à publicação, e só coloco no ar o que testei e revisei. Também escrevi quatro guias sobre desenvolvimento web, segurança, inteligência artificial e produtividade.
 
-Um exemplo do que posso desenvolver: um sistema de agendamento para uma clínica. O paciente escolhe o dia e o horário pelo celular, o servidor confere se a vaga está livre e grava no banco, e a recepção acompanha tudo em um painel com login, agenda do dia e relatórios. Tudo isso com **React**, **Node.js** e **MySQL**.
+### Um exemplo do que posso construir
+
+Imagine uma clínica que ainda marca consultas por telefone. Com **React**, **Node.js** e **MySQL**, dá para entregar:
+
+- **Para o paciente:** uma página em que ele escolhe o dia e o horário pelo celular, sem ligar.
+- **Para a recepção:** um painel com login, agenda do dia, remarcações e relatórios.
+- **Por trás:** um servidor que impede duas consultas no mesmo horário e protege os dados dos pacientes.
 
 ## O que eu faço
 
