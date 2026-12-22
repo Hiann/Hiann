@@ -2,71 +2,55 @@
 
 # Hiann Alexander Mendes de Oliveira 👋
 
-![Python](https://img.shields.io/badge/Python-blue?style=flat-square&logo=python&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-Hiann-black?style=flat-square&logo=github)
-![Status](https://img.shields.io/badge/Status-Acadêmico-lightgrey?style=flat-square)
+**Desenvolvedor full stack** · Goiânia, Brasil
 
-🎓 **Sistemas de Informação** — conclusão prevista: **março/2026**  
-💻 **Python • Visão Computacional • Desenvolvimento de Software**  
-🚀 Projetos aplicados, foco em qualidade, organização e boas práticas
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mim
-Estudante de **Sistemas de Informação**, com atuação em **programação, análise e manutenção de sistemas**.  
-Experiência prática em **projetos acadêmicos e estágio**, desenvolvendo soluções em **Python, Java e aplicações Web (HTML/CSS)**, com integração a bancos de dados **SQL Server, MySQL e MongoDB**.
+## Sobre mim
 
-Vivência em **metodologias ágeis (Scrum)**, atuando na correção de erros, implementação de funcionalidades e melhoria contínua de sistemas, seguindo **boas práticas de código**.  
-Interesse contínuo em **Inteligência Artificial**, com foco em **Deep Learning e Visão Computacional**.
+Sou formado em **Sistemas de Informação** (março de 2026) e trabalho com desenvolvimento web. Crio e mantenho sites e sistemas para clientes, do layout no Figma à publicação: front-end, back-end, banco de dados e painel administrativo.
 
----
+No dia a dia, desenvolvo em código, com **React**, **Node.js**, **Express** e **MySQL**. Também uso agentes de IA para programar, sempre revisando e testando o código antes de publicar.
 
-## 🛠️ Tecnologias & Ferramentas
+## Tecnologias
 
-<p align="center">
+| Área | O que uso |
+|---|---|
+| **Front-end** | HTML, CSS, JavaScript, TypeScript, React, Next.js, Vite, Tailwind CSS |
+| **Back-end** | Node.js, Express, PHP |
+| **Banco de dados** | MySQL |
+| **Publicação** | cPanel, Vercel, GitHub Actions |
+| **Ferramentas** | Git, GitHub, VS Code, Figma, Claude Code |
 
-<strong>Linguagens & Bibliotecas</strong><br/>
-Python • Java • OpenCV • YOLOv8 • HTML • CSS • JavaScript
+## Projetos em destaque
 
+| Projeto | O que é | Feito com |
+|---|---|---|
+| [**Portfólio**](https://github.com/Hiann/Meu-Portfolio-Pro) | Meu site pessoal, com tema claro e escuro e projetos carregados pela API do GitHub ([ver no ar](https://meu-portfolio-pro.vercel.app)) | Next.js, TypeScript |
+| [**DevCommand**](https://github.com/Hiann/Devcommand) | Guia interativo de atalhos e comandos para desenvolvedores | React, TypeScript, Tailwind CSS |
+| [**Finance Pro**](https://github.com/Hiann/Projeto_Pessoal_Gastos) | Controle financeiro pessoal, com gráficos, relatórios e exportação para Excel | PHP, MySQL, JavaScript |
 
-<strong>Bancos de Dados</strong><br/>
-SQL Server • MySQL • MongoDB
+Na faculdade, meu TCC foi sobre [detecção de Anaplasma em plaquetas](https://github.com/Hiann/TCC-Deteccao-Plaquetas), com visão computacional.
 
+## O que escrevo
 
-<strong>Ferramentas & Metodologias</strong><br/>
-Git • GitHub • Scrum • Jira
+Sou autor de uma coleção de livros práticos em português:
 
-</p>
+- **Deploy sem medo:** construir e publicar projetos web com React, Node.js e MySQL.
+- **Por dentro da IA:** inteligência artificial do zero.
+- **Segurança sem medo:** proteção de sites, servidores e contas.
+- **Guia de desenvolvimento e produtividade:** atalhos, terminal, Git, Excel e ferramentas do dia a dia.
 
----
+## Contato
 
-## 📌 Projetos em Destaque
-
-### 🔹 TCC — Detecção de Anaplasma em Plaquetas
-Projeto de **Visão Computacional** voltado à detecção automatizada de estruturas  
-em imagens laboratoriais, utilizando **YOLOv8** e técnicas de Deep Learning.
-
-🔗 **Repositório:**  
-👉 https://github.com/Hiann/TCC-Deteccao-Plaquetas
-
----
-
-### 🔹 Assistente para Defesa de TCC
-Aplicação web **offline** desenvolvida para apoio a apresentações acadêmicas,  
-com funcionalidades de cronômetro, checklist, controle de notas e organização da banca.
-
-🔗 **Repositório:**  
-👉 https://github.com/Hiann/cronometro-tcc
-
----
-
-## 📫 Contato
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/hiann-alexander" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Conectar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge">
-</a>
-</div
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hiann-alexander)
