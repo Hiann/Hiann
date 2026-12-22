@@ -61,15 +61,6 @@ Também uso agentes de IA para programar, sempre revisando e testando o código 
 
 Na faculdade, meu TCC foi sobre [detecção de Anaplasma em plaquetas](https://github.com/Hiann/TCC-Deteccao-Plaquetas), com visão computacional.
 
-## O que escrevo
-
-Sou autor de uma coleção de livros práticos em português:
-
-- **Deploy sem medo:** construir e publicar projetos web com React, Node.js e MySQL.
-- **Por dentro da IA:** inteligência artificial do zero.
-- **Segurança sem medo:** proteção de sites, servidores e contas.
-- **Guia de desenvolvimento e produtividade:** atalhos, terminal, Git, Excel e ferramentas do dia a dia.
-
 ## Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hiann-alexander)
