@@ -8,9 +8,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
 </div>
 
@@ -18,27 +16,40 @@
 
 ## Sobre mim
 
-Sou formado em **Sistemas de Informação** (março de 2026) e trabalho com desenvolvimento web. Crio e mantenho sites e sistemas para clientes, do layout no Figma à publicação: front-end, back-end, banco de dados e painel administrativo.
+Sou desenvolvedor full stack, formado em Sistemas de Informação. Construo projetos web completos: a interface que a pessoa usa, o servidor, o banco de dados e o painel em que o cliente administra tudo.
 
-No dia a dia, desenvolvo em código, com **React**, **Node.js**, **Express** e **MySQL**. Também uso agentes de IA para programar, sempre revisando e testando o código antes de publicar.
+Um exemplo é uma página de links que construí para uma empresa, com painel administrativo, editor visual e métricas de acesso, feita com **React**, **Node.js** e **MySQL**.
+
+## O que eu faço
+
+| Área | Na prática |
+|---|---|
+| **Front-end** | Transformo o layout do Figma em páginas que funcionam no computador e no celular |
+| **Back-end** | Crio APIs em Node.js, com login, regras do sistema e integração com o banco |
+| **Banco de dados** | Modelo tabelas, relacionamentos e consultas em MySQL |
+| **Painel administrativo** | Monto a área em que o cliente entra com senha, edita o conteúdo e acompanha os números |
+| **Publicação** | Coloco o projeto no ar e automatizo testes com GitHub Actions |
+| **Cibersegurança** | Tenho conhecimentos básicos e aplico nos projetos: proteção de senhas, controle de acesso, validação de dados e backup |
+
+Também uso agentes de IA para programar, sempre revisando e testando o código antes de publicar.
 
 ## Tecnologias
 
-| Área | O que uso |
+| Grupo | O que uso |
 |---|---|
-| **Front-end** | HTML, CSS, JavaScript, TypeScript, React, Next.js, Vite, Tailwind CSS |
-| **Back-end** | Node.js, Express, PHP |
-| **Banco de dados** | MySQL |
-| **Publicação** | cPanel, Vercel, GitHub Actions |
-| **Ferramentas** | Git, GitHub, VS Code, Figma, Claude Code |
+| **Linguagens** | JavaScript, TypeScript, SQL, HTML e CSS |
+| **Front-end** | React, Next.js e Vite |
+| **Back-end e banco** | Node.js e MySQL |
+| **Publicação** | cPanel, Vercel e GitHub Actions |
+| **Ferramentas** | Git, GitHub, VS Code, Figma e Claude Code |
 
 ## Projetos em destaque
 
 | Projeto | O que é | Feito com |
 |---|---|---|
-| [**Portfólio**](https://github.com/Hiann/Meu-Portfolio-Pro) | Meu site pessoal, com tema claro e escuro e projetos carregados pela API do GitHub ([ver no ar](https://meu-portfolio-pro.vercel.app)) | Next.js, TypeScript |
-| [**DevCommand**](https://github.com/Hiann/Devcommand) | Guia interativo de atalhos e comandos para desenvolvedores | React, TypeScript, Tailwind CSS |
-| [**Finance Pro**](https://github.com/Hiann/Projeto_Pessoal_Gastos) | Controle financeiro pessoal, com gráficos, relatórios e exportação para Excel | PHP, MySQL, JavaScript |
+| [**Portfólio**](https://github.com/Hiann/Meu-Portfolio-Pro) | Meu site pessoal, com tema claro e escuro e projetos carregados pela API do GitHub ([ver no ar](https://meu-portfolio-pro.vercel.app)) | Next.js e TypeScript |
+| [**DevCommand**](https://github.com/Hiann/Devcommand) | Guia interativo de atalhos e comandos para desenvolvedores | React e TypeScript |
+| [**Cronômetro TCC**](https://github.com/Hiann/Cronometro-tcc) | Assistente para a defesa do TCC, com cronômetro, checklist e notas, que funciona sem internet | HTML, CSS e JavaScript |
 
 Na faculdade, meu TCC foi sobre [detecção de Anaplasma em plaquetas](https://github.com/Hiann/TCC-Deteccao-Plaquetas), com visão computacional.
 
