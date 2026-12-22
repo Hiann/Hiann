@@ -7,7 +7,6 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 </div>
@@ -16,7 +15,7 @@
 
 ## Sobre mim
 
-Sou desenvolvedor full stack, formado em Sistemas de Informação pelo IF Goiano. No trabalho, recebo as telas prontas no Figma e construo o que vem depois: a página, a API, o banco de dados e o painel em que o cliente edita o próprio conteúdo. São projetos de clientes reais, que acompanho até a publicação.
+Sou desenvolvedor full stack, formado em Sistemas de Informação pelo IF Goiano. No trabalho, recebo as telas prontas no Figma e construo o que vem depois: as páginas, o painel em que o cliente edita o próprio conteúdo e o banco de dados. São projetos de clientes reais, que acompanho até a publicação.
 
 Nos projetos próprios, parto de problemas fáceis de reconhecer. A clínica que marca dois pacientes no mesmo horário. A loja que só descobre que o produto acabou na hora de vender. O estudante que precisa treinar para a banca do TCC. Cada um virou um sistema, e o código está aqui no meu GitHub.
 
@@ -27,10 +26,9 @@ No meu TCC, treinei um modelo de visão computacional para encontrar [plaquetas 
 | Área | Na prática |
 |---|---|
 | **Front-end** | Codifico as telas prontas do Figma em páginas que funcionam no computador e no celular |
-| **Back-end** | Crio APIs em Node.js, com login, regras do sistema e integração com o banco |
-| **Banco de dados** | Modelo tabelas, relacionamentos e consultas em MySQL |
+| **Banco de dados** | Crio e configuro bancos de dados MySQL |
 | **Painel administrativo** | Monto a área em que o cliente entra com senha, edita o conteúdo e acompanha os números |
-| **Publicação** | Coloco o projeto no ar e automatizo testes com GitHub Actions |
+| **Publicação** | Coloco o projeto no ar em cPanel e Vercel e automatizo testes com GitHub Actions |
 | **Cibersegurança** | Tenho conhecimentos básicos e aplico nos projetos: proteção de senhas, controle de acesso, validação de dados e backup |
 
 Também uso agentes de IA para programar, sempre revisando e testando o código antes de publicar.
@@ -41,7 +39,7 @@ Também uso agentes de IA para programar, sempre revisando e testando o código 
 |---|---|
 | **Linguagens** | JavaScript, TypeScript, SQL, HTML e CSS |
 | **Front-end** | React, Next.js e Vite |
-| **Back-end e banco** | Node.js e MySQL |
+| **Banco de dados** | MySQL |
 | **Publicação** | cPanel, Vercel e GitHub Actions |
 | **Ferramentas** | Git, GitHub, VS Code, Claude Code e Figma (para consultar os protótipos) |
 
