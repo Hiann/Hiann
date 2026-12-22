@@ -16,17 +16,11 @@
 
 ## Sobre mim
 
-Sou desenvolvedor full stack, formado em Sistemas de Informação. Transformo telas prontas do Figma em sistemas completos: a página que o público usa, o servidor, o banco de dados e o painel em que o cliente administra tudo.
+Sou desenvolvedor full stack, formado em Sistemas de Informação pelo IF Goiano. No trabalho, recebo as telas prontas no Figma e construo o que vem depois: a página, a API, o banco de dados e o painel em que o cliente edita o próprio conteúdo. São projetos de clientes reais, que acompanho até a publicação.
 
-Trabalho em projetos de clientes reais, da primeira tela à publicação, e só coloco no ar o que testei e revisei.
+Nos projetos próprios, parto de problemas fáceis de reconhecer. A clínica que marca dois pacientes no mesmo horário. A loja que só descobre que o produto acabou na hora de vender. O estudante que precisa treinar para a banca do TCC. Cada um virou um sistema, e o código está aqui no meu GitHub.
 
-### Um exemplo do que posso construir
-
-Imagine uma clínica que ainda marca consultas por telefone. Com **React**, **Node.js** e **MySQL**, dá para entregar:
-
-- **Para o paciente:** uma página em que ele escolhe o dia e o horário pelo celular, sem ligar.
-- **Para a recepção:** um painel com login, agenda do dia, remarcações e relatórios.
-- **Por trás:** um servidor que impede duas consultas no mesmo horário e protege os dados dos pacientes.
+No meu TCC, treinei um modelo de visão computacional para encontrar [plaquetas infectadas por Anaplasma](https://github.com/Hiann/TCC-Deteccao-Plaquetas) em imagens de microscopia.
 
 ## O que eu faço
 
@@ -53,13 +47,13 @@ Também uso agentes de IA para programar, sempre revisando e testando o código 
 
 ## Projetos em destaque
 
-| Projeto | O que é | Feito com |
+| Projeto | O que resolve | Feito com |
 |---|---|---|
-| [**Portfólio**](https://github.com/Hiann/Meu-Portfolio-Pro) | Meu site pessoal, com tema claro e escuro e projetos carregados pela API do GitHub ([ver no ar](https://meu-portfolio-pro.vercel.app)) | Next.js e TypeScript |
-| [**DevCommand**](https://github.com/Hiann/Devcommand) | Guia interativo de atalhos e comandos para desenvolvedores | React e TypeScript |
-| [**Cronômetro TCC**](https://github.com/Hiann/Cronometro-tcc) | Assistente para a defesa do TCC, com cronômetro, checklist e notas, que funciona sem internet | HTML, CSS e JavaScript |
-
-Na faculdade, meu TCC foi sobre [detecção de Anaplasma em plaquetas](https://github.com/Hiann/TCC-Deteccao-Plaquetas), com visão computacional.
+| [**MediFlow**](https://github.com/Hiann/MediFlow) | Agenda de consultas para clínicas. Antes de salvar, o servidor confere se o médico já tem paciente naquele horário e recusa o conflito | JavaScript, FastAPI e SQLite |
+| [**Stock Flow**](https://github.com/Hiann/Stock-Flow) | Controle de estoque com painel de gráficos, histórico de entradas e saídas, lista do que precisa de reposição e exportação para Excel. Barra a venda sem saldo | JavaScript, FastAPI e SQLite |
+| [**Portfólio**](https://github.com/Hiann/Meu-Portfolio-Pro) | Meu site pessoal ([ver no ar](https://meu-portfolio-pro.vercel.app)). Busca os projetos pela API do GitHub, tem tema claro e escuro e um formulário que envia e-mail pelo servidor | Next.js e TypeScript |
+| [**DevCommand**](https://github.com/Hiann/Devcommand) | Consulta rápida de atalhos e comandos de Git, terminal, VS Code, Markdown, Excel e sistema, com busca | React e TypeScript |
+| [**Cronômetro TCC**](https://github.com/Hiann/Cronometro-tcc) | Treino para a defesa do TCC: cronômetro, checklist, notas e um simulador de banca que lê as perguntas em voz alta. Funciona sem internet | HTML, CSS e JavaScript |
 
 ## Contato
 
