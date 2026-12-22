@@ -7,6 +7,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 </div>
@@ -17,7 +18,7 @@
 
 Sou desenvolvedor full stack, formado em Sistemas de Informação pelo IF Goiano. Recebo as telas prontas no Figma e programo o projeto inteiro: front-end, back-end, banco de dados e painel administrativo.
 
-Na prática, funciona assim: o visitante preenche o formulário do site, a API confere os dados e grava no MySQL, e o contato aparece no painel do cliente. Pelo mesmo painel, ele entra com login, troca um título ou um texto e a mudança vai para o site, sem ninguém mexer no código. São projetos de clientes reais, que acompanho até a publicação.
+Na prática, funciona assim: o visitante preenche o formulário do site, a API em Node.js confere os dados e grava no MySQL, e o contato aparece no painel do cliente. Pelo mesmo painel, ele entra com login, troca um título ou um texto e a mudança vai para o site, sem ninguém mexer no código. São projetos de clientes reais, que acompanho até a publicação.
 
 Nos projetos próprios, parto de problemas fáceis de reconhecer. A clínica que marca dois pacientes no mesmo horário. A loja que só descobre que o produto acabou na hora de vender. O estudante que precisa treinar para a banca do TCC. Cada um virou um sistema, e o código está aqui no meu GitHub.
 
@@ -28,10 +29,10 @@ No meu TCC, treinei um modelo de visão computacional para encontrar [plaquetas 
 | Área | Na prática |
 |---|---|
 | **Front-end** | Codifico as telas prontas do Figma em páginas que funcionam no computador e no celular |
-| **Back-end** | Trabalho com APIs que recebem os dados da tela, validam, gravam no banco e devolvem a resposta |
+| **Back-end** | Trabalho com APIs em Node.js que recebem os dados da tela, validam, gravam no banco e devolvem a resposta |
 | **Banco de dados** | Crio e configuro bancos MySQL, com as tabelas que guardam conteúdo, usuários e contatos |
 | **Painel administrativo** | Monto a área em que o cliente entra com login, edita o site, vê os contatos recebidos e acompanha os números |
-| **Publicação** | Coloco o projeto no ar em cPanel e Vercel e automatizo testes com GitHub Actions |
+| **Publicação** | Coloco no ar e atualizo aplicações Node.js no servidor, uso cPanel e Vercel e automatizo testes com GitHub Actions |
 | **Cibersegurança** | Tenho conhecimentos básicos e aplico nos projetos: proteção de senhas, controle de acesso, validação de dados e backup |
 
 Também uso agentes de IA para programar, sempre revisando e testando o código antes de publicar.
@@ -42,7 +43,7 @@ Também uso agentes de IA para programar, sempre revisando e testando o código 
 |---|---|
 | **Linguagens** | JavaScript, TypeScript, SQL, HTML e CSS |
 | **Front-end** | React, Next.js e Vite |
-| **Banco de dados** | MySQL |
+| **Back-end e banco** | Node.js e MySQL |
 | **Publicação** | cPanel, Vercel e GitHub Actions |
 | **Ferramentas** | Git, GitHub, VS Code, Claude Code e Figma (para consultar os protótipos) |
 
