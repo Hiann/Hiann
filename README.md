@@ -18,7 +18,9 @@
 
 Sou desenvolvedor full stack, formado em Sistemas de Informação. Recebo as telas já prototipadas no Figma e, a partir delas, programo o projeto completo: a interface que a pessoa usa, o servidor, o banco de dados e o painel em que o cliente administra tudo. A criação do design não é comigo: meu trabalho começa na codificação.
 
-Um exemplo é uma página de links que programei para uma empresa, com painel administrativo, editor visual e métricas de acesso, feita com **React**, **Node.js** e **MySQL**.
+Entrei no mercado de trabalho em 2026 e tenho menos de um ano de experiência. Mesmo atuando como full stack, ainda estou começando a trilhar o meu caminho.
+
+Um exemplo do que já fiz é uma página de links que programei para uma empresa, com painel administrativo, editor visual e métricas de acesso, feita com **React**, **Node.js** e **MySQL**.
 
 ## O que eu faço
 
