@@ -1,0 +1,53 @@
+name: Testar e publicar (Deploy)
+on:
+  push:
+    branches: [teste-workflows-livro]          # só o que chega na main vai para o ar
+
+permissions:
+  contents: read
+
+concurrency: publicar         # uma publicação por vez, sem atropelo
+
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm test
+
+  publicar:
+    needs: testar             # só começa se os testes passarem
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci && npm run build
+      - name: Servidor de treino dentro da própria máquina do GitHub
+        run: |
+          sudo useradd -m deploy && sudo usermod -p '*' deploy
+          ssh-keygen -q -t ed25519 -N '' -f "$RUNNER_TEMP/chave"
+          sudo install -d -m 700 -o deploy -g deploy /home/deploy/.ssh /home/deploy/site
+          sudo install -m 600 -o deploy -g deploy "$RUNNER_TEMP/chave.pub" /home/deploy/.ssh/authorized_keys
+          sudo mkdir -p /run/sshd && sudo chmod 755 /home/deploy /home/deploy/site
+          sudo systemctl start ssh
+          for i in 1 2 3 4 5; do ssh-keyscan 127.0.0.1 > "$RUNNER_TEMP/conhecidos" 2>/dev/null; [ -s "$RUNNER_TEMP/conhecidos" ] && break; sleep 2; done
+          (cd /tmp && nohup python3 -c "import http.server as h
+          class H(h.SimpleHTTPRequestHandler):
+              def translate_path(s,p): return '/home/deploy/site/atual/index.html' if p=='/' else '/nao'
+          h.HTTPServer(('127.0.0.1',8088),H).serve_forever()" >/dev/null 2>&1 &)
+      - name: Preparar a chave
+        run: |
+          CHAVE="$(cat "$RUNNER_TEMP/chave")"; CONHECIDOS="$(cat "$RUNNER_TEMP/conhecidos")"
+          mkdir -p ~/.ssh && chmod 700 ~/.ssh
+          printf '%s\n' "$CHAVE" > ~/.ssh/id_ed25519
+          printf '%s\n' "$CONHECIDOS" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/id_ed25519
+      - name: Publicar
+        env:
+          SERVIDOR: deploy@127.0.0.1
+          SITE: http://127.0.0.1:8088
+        run: bash scripts/publicar.sh

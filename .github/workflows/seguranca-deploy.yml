@@ -1,0 +1,34 @@
+name: Testar e publicar (Seguranca)
+on:
+  push:
+    branches: [teste-workflows-livro]
+
+permissions:
+  contents: read                      # o token do workflow só lê o código
+
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # versão atual, fixada
+        with:
+          persist-credentials: false   # o token não fica no repositório clonado
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # versão atual
+        with:
+          node-version: 22
+      - run: npm ci --ignore-scripts   # instala o lockfile, sem rodar scripts
+      - run: npm audit --omit=dev --audit-level=high
+      - run: npm test                  # inclui os testes de segurança do capítulo 43
+
+  publicar:
+    needs: testar
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce
+        with:
+          node-version: 22             # a mesma versão testada
+      - run: npm ci --ignore-scripts && npm run build
+      - run: ls -l dist/index.html

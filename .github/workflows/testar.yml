@@ -1,0 +1,20 @@
+name: Testar
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read              # o robô só pode ler o código
+
+jobs:
+  testar:
+    runs-on: ubuntu-latest    # uma máquina nova, emprestada pelo GitHub
+    steps:
+      - uses: actions/checkout@v7       # baixa o seu código
+      - uses: actions/setup-node@v7     # instala o Node.js
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci           # instala exatamente o que está no package-lock
+      - run: npm test
+      - run: npm run build
